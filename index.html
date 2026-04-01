@@ -180,7 +180,7 @@
             { id: 'pancake', icon: '🥞', type: 'chametz', name: 'פנקייק' },
             
             // כשר לפסח מובהק
-            { id: 'matzah', icon: '🫓', type: 'kosher', name: 'מצה' },
+            { id: 'matzah', icon: '<svg viewBox="0 0 100 100" width="1em" height="1em"><defs><pattern id="mh" x="0" y="0" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1" fill="#7a421b" opacity="0.7"/></pattern></defs><rect x="2" y="2" width="96" height="96" fill="#f5e1b8" stroke="#cca666" stroke-width="2" rx="2"/><path d="M10 10 Q20 5 25 15 T15 25 Z M75 80 Q85 75 85 90 T70 85 Z M65 15 Q80 20 75 30 T55 25 Z M20 75 Q15 65 30 70 T35 85 Z" fill="#8b4513" opacity="0.4"/><circle cx="50" cy="50" r="20" fill="#a0522d" opacity="0.15"/><rect x="2" y="2" width="96" height="96" fill="url(#mh)" rx="2"/></svg>', type: 'kosher', name: 'מצה' },
             { id: 'wine', icon: '🍷', type: 'kosher', name: 'יין' },
             { id: 'potato', icon: '🥔', type: 'kosher', name: 'תפוח אדמה' },
             { id: 'egg', icon: '🥚', type: 'kosher', name: 'ביצה' },
@@ -387,7 +387,7 @@
             // יצירת אלמנט DOM
             const el = document.createElement('div');
             el.className = 'game-item';
-            el.textContent = randomItem.icon;
+            el.innerHTML = randomItem.icon;
             
             // מיקום התחלתי אקראי בציר X (לשמור בתוך הגבולות)
             const gameWidth = UI.area.clientWidth;
@@ -538,4 +538,3 @@
     </script>
 </body>
 </html>
-
